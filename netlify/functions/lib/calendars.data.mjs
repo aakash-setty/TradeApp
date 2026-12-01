@@ -121,5 +121,9 @@ export default [
   {
     "name": "Jenna",
     "url": "https://app.qgenda.com/ical?key=c4ba6b72-4177-4ecc-904d-f8d8bb703c7a"
+  },
+  {
+    "name": "Casey",
+    "url": "https://app.qgenda.com/ical?key=377df6ee-d9c8-4d5a-aa34-457e1413bf90"
   }
 ];
